@@ -1,7 +1,5 @@
 # Distributed Scalar-on-Function Quantile Regression with Convolution Smoothing
 
-**Xiaojing Liu, Ping Yu and Jianhong Shi**  
-School of Mathematical Science, Shanxi Normal University, Taiyuan, China
 
 `distFQR` estimates conditional quantiles of a scalar response from functional predictors. For example, a site's monthly pollution profile can be used to predict the median and upper quartile of its average concentration the following year.
 
