@@ -102,10 +102,4 @@ The study used several implementations, including `quantreg` and `conquer` for s
 | Estimate pointwise slope intervals | `dfqr_pointwise()` |
 | Construct and evaluate prediction intervals | `dfqr_interval()`, `dfqr_interval_score()` |
 
-## Authors and use
 
-Xiaojing Liu, Ping Yu and Jianhong Shi  
-School of Mathematical Science, Shanxi Normal University, Taiyuan, China  
-Contact [Ping Yu](mailto:ypxye@sina.com).
-
-The package terms are in `LICENSE` inside the source archive. Consult the original data providers' terms before redistributing study data.
